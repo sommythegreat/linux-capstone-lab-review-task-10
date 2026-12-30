@@ -1,0 +1,11 @@
+capstone_lab
+├── backup
+│   └── notes.txt
+├── bin
+├── docs
+│   ├── report.txt
+│   └── secure.txt
+└── scripts
+    └── report.txt
+
+5 directories, 4 files

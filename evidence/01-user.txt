@@ -1,0 +1,1 @@
+uid=1006(Capstone01) gid=1006(Capstone01) groups=1006(Capstone01),27(sudo),968(vboxsf)
